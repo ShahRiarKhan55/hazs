@@ -1,0 +1,21 @@
+# data
+data/
+*.dat
+*.csv
+*.xlsx
+# results and figures
+outputs/
+results*/
+*.pdf
+*.png
+*.svg
+*.tex
+*.log
+# models and caches
+*.pkl
+*.joblib
+*.pt
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
